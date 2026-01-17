@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390, initial-scale=1.0, user-scalable=no">
+<title>I'm Sorry Shreya ❤️</title>
+
+<!-- NEW FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&family=Sacramento&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+/* ================= RESET ================= */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  width:100vw;height:100vh;overflow:hidden;
+  font-family:"Nunito",sans-serif;
+  background:
+    radial-gradient(circle at 20% 20%, #39001255, transparent 45%),
+    radial-gradient(circle at 80% 30%, #26000c55, transparent 45%),
+    linear-gradient(180deg,#fff0f6,#f6e9ff);
+  animation:bgBreath 12s ease-in-out infinite;
+}
+
+@keyframes bgBreath{
+  0%,100%{filter:brightness(1)}
+  50%{filter:brightness(1.05)}
+}
+
+/* ================= FLOATING GLOW HEARTS ================= */
+.heart{
+  position:absolute;width:24px;height:24px;
+  background:#ff6fae;
+  transform:rotate(45deg);
+  filter:blur(.5px);
+  box-shadow:0 0 25px #ff9acb;
+  animation:float 14s infinite ease-in-out;
+}
+.heart::before,.heart::after{
+  content:"";position:absolute;
+  width:24px;height:24px;background:inherit;border-radius:50%;
+}
+.heart::before{top:-12px;}
+.heart::after{left:-12px;}
+
+@keyframes float{
+  0%{transform:translateY(0) rotate(45deg);opacity:0}
+  20%{opacity:.7}
+  100%{transform:translateY(-800px) rotate(45deg);opacity:0}
+}
+
+/* ================= APP ================= */
+.app{
+  width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* ================= CARD ================= */
+.card{
+  width:92%;max-width:360px;
+  background:linear-gradient(180deg,#ffffff,#fff7fb);
+  border-radius:34px;
+  padding:32px 22px;
+  box-shadow:
+    0 30px 70px rgba(57,0,18,.35),
+    0 0 30px rgba(255,160,210,.35);
+  backdrop-filter:blur(10px);
+  animation:cardIn 1s ease forwards;
+}
+@keyframes cardIn{
+  from{opacity:0;transform:translateY(40px) scale(.9)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+/* ================= SLIDES ================= */
+.slide{display:none;}
+.slide.active{
+  display:block;
+  animation:slideIn .9s cubic-bezier(.19,1,.22,1);
+}
+@keyframes slideIn{
+  from{opacity:0;transform:translateY(30px) scale(.95);filter:blur(6px)}
+  to{opacity:1;transform:none;filter:none}
+}
+
+/* ================= STICKER ================= */
+.sticker{
+  width:100%;height:150px;
+  border-radius:24px;
+  background:linear-gradient(180deg,#ffd6ea,#f1e6ff);
+  box-shadow:inset 0 0 30px rgba(255,160,210,.4);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:20px;
+}
+.sticker span{font-size:13px;color:#390012;opacity:.6}
+
+/* ================= TEXT ================= */
+h1{
+  font-family:"Sacramento",cursive;
+  font-size:36px;
+  color:#390012;
+  text-align:center;
+  margin-bottom:14px;
+  text-shadow:0 0 15px #ffb3d9;
+}
+p{
+  font-size:15px;
+  color:#26000c;
+  line-height:1.8;
+  text-align:center;
+}
+
+/* ================= BUTTON ================= */
+.btn{
+  margin-top:28px;width:100%;
+  padding:16px 0;border:none;
+  border-radius:60px;
+  background:linear-gradient(135deg,#390012,#26000c);
+  color:#fff;font-size:15px;
+  box-shadow:0 0 25px rgba(57,0,18,.6);
+  transition:.4s;
+}
+.btn:active{transform:scale(.95);}
+
+/* ================= PROMISE CARDS ================= */
+.promise{
+  background:linear-gradient(180deg,#fff,#f9efff);
+  border-radius:24px;
+  padding:20px;
+  margin-top:16px;
+  box-shadow:
+    0 15px 30px rgba(57,0,18,.25),
+    0 0 20px rgba(255,170,220,.35);
+  cursor:pointer;
+  transition:1s cubic-bezier(.19,1,.22,1);
+}
+.promise.hide{
+  transform:translateX(140%) rotate(8deg);
+  opacity:0;
+}
+
+/* ================= FINAL SORRY ================= */
+.big-sorry{
+  font-family:"Quicksand",sans-serif;
+  font-size:16px;
+  color:#26000c;
+  line-height:2;
+  background:linear-gradient(180deg,#fff,#fde8f3);
+  padding:26px;
+  border-radius:26px;
+  box-shadow:
+    0 20px 50px rgba(57,0,18,.35),
+    inset 0 0 30px rgba(255,170,220,.3);
+}
+
+/* ================= DESKTOP BLOCK ================= */
+@media(min-width:768px){
+  body::before{
+    content:"Open on phone 📱";
+    position:fixed;inset:0;
+    background:#000;color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    z-index:999;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="heart" style="left:12%;bottom:-40px"></div>
+<div class="heart" style="left:48%;bottom:-60px;animation-delay:3s"></div>
+<div class="heart" style="left:82%;bottom:-50px;animation-delay:6s"></div>
+
+<div class="app">
+<div class="card">
+
+<!-- SLIDE 1 -->
+<div class="slide active">
+  <div class="sticker"><span>cute.png</span></div>
+  <h1>Hey Shreya</h1>
+  <p>
+    Before anything else…<br>
+    please give me a moment of your heart.
+  </p>
+  <button class="btn" onclick="next()">Continue ❤️</button>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide">
+  <div class="sticker"><span>sad.png</span></div>
+  <p>
+    I know I hurt you…<br>
+    and I hate myself for becoming the reason behind your silence.
+  </p>
+  <button class="btn" onclick="next()">Next →</button>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide">
+  <h1>Little things I want to tell you…</h1>
+
+  <div class="promise" onclick="this.classList.add('hide')">
+    I failed to understand you when all you needed was patience and care.
+  </div>
+
+  <div class="promise" onclick="this.classList.add('hide')">
+    I let my ego speak louder than my love — and I regret it deeply.
+  </div>
+
+  <div class="promise" onclick="this.classList.add('hide')">
+    ❤️ I promise you, Shreya… my actions will speak louder than these words.
+  </div>
+
+  <button class="btn" onclick="next()">My message →</button>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide">
+  <h1>From my heart…</h1>
+  <div class="sticker"><span>heart.png</span></div>
+  <button class="btn" onclick="next()">Tap to see message ↓</button>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide">
+  <h1>I’m Sorry, Shreya</h1>
+  <div class="big-sorry">
+    I’m sorry for every moment I made you question your worth.<br><br>
+    I’m sorry for the nights you stayed quiet while I should have listened.<br><br>
+    You were never an option to me — you were always the priority I failed to protect.<br><br>
+    If love still exists in your heart for me, I promise to guard it with everything I am.<br><br>
+    Even if forgiveness takes time… I’ll wait — because you are worth it.
+  </div>
+</div>
+
+</div>
+</div>
+
+<script>
+let i=0;
+const slides=document.querySelectorAll(".slide");
+function next(){
+  slides[i].classList.remove("active");
+  i++;
+  if(i>=slides.length)i=slides.length-1;
+  slides[i].classList.add("active");
+}
+</script>
+
+</body>
+</html>
